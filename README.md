@@ -29,7 +29,7 @@ A curated registry of tools purpose-built for agentic systems — verified by en
 **[Commune](https://commune.email)** — Purpose-built email and SMS infrastructure for AI agents. Each agent gets its own inbox, inbound emails fire webhooks, threads track across clients, and attachments are threat-scanned before delivery. Inbound emails include extracted structured data (intent, urgency, topics) without a separate LLM call. Six security layers including prompt injection detection and phishing filtering. Python SDK (`commune-mail`), TypeScript SDK (`commune-ai`), MCP server (`uvx commune-mcp`).
 
 - `pip install commune-mail` / `npm install commune-ai`
-- GitHub: [commune-python](https://github.com/shanjairaj7/commune-python) · [commune-ai](https://github.com/shanjairaj7/commune-ai) · [commune-mcp](https://github.com/shanjairaj7/commune-mcp) · [examples](https://github.com/shanjairaj7/email-for-agents)
+- GitHub: [commune-python](https://github.com/shanjai-raj/commune-python) · [commune-ai](https://github.com/shanjai-raj/commune-ai) · [commune-mcp](https://github.com/shanjai-raj/commune-mcp) · [examples](https://github.com/shanjai-raj/commune-cookbook)
 - Purpose-built for agents
 
 **[Resend](https://resend.com)** · YC W23 — Modern email API built for developers. Transactional and marketing email with React Email templates, inbound email, webhooks, and DKIM/SPF/DMARC. Clean API for agents that need to send styled emails. Does not provision per-agent isolated inboxes.

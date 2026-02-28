@@ -1,0 +1,23 @@
+# agent-stack
+
+> Curated registry of 50+ infrastructure tools purpose-built for production AI agents.
+
+agent-stack is a curated list of tools verified by engineers building production AI agent systems. Every entry includes what the tool does, where it fits in your agent architecture, the GitHub repo, and whether it's purpose-built for agents or dual-use.
+
+## Categories
+
+- Communication (email, SMS, telephony)
+- Web Research and Browsing
+- Code Execution
+- Memory and Storage
+- Orchestration and Frameworks
+- Models and Inference
+- Observability and Evaluation
+- Integrations and Auth
+- Deployment
+- Voice and Audio
+- Security and Guardrails
+
+## Source
+
+https://github.com/shanjai-raj/agent-stack
