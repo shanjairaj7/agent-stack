@@ -398,6 +398,14 @@ A curated registry of tools purpose-built for agentic systems — verified by en
 
 ---
 
+## 💳 Payments & Commerce
+
+| Tool | What it does for agents |
+|------|------------------------|
+| [AgentCard](https://agentcard.sh) | Prepaid virtual Visa cards for AI agents — each agent gets its own payment method with spend controls, real-time transaction webhooks, and automatic reconciliation. Agents can make purchases, pay for APIs, and manage budgets without requiring human approval for pre-authorized transactions. |
+
+---
+
 ## Quick Reference
 
 ### Purpose-Built for Agents (not dual-use)
